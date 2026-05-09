@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>53530R4NG Portfolio</title>
+</head>
+<body>
+
+    <section id="home">
+        <div>
+            <h1 style="background-color: #ffd100; font-family: Arial, Helvetica, sans-serif;">MY PORTFOLIO</h1>
+        </div>
+        
+        <nav>
+            <button onclick="showPage('github')" style="background-color: #000080;color: #ffffff;">GITHUB</button>
+            <button onclick="showPage('linkedin')" style="background-color: #000080; color: #ffffff;">LINKEDIN</button>
+        </nav>
+
+        <div>
+            <img src="https://libertymaniacs.com/cdn/shop/products/mockup-cf3fd80f_1600x.jpg?v=1601318189" alt="Logo" width="550" height="550">
+            
+            <h2 style="font-family: Arial, Helvetica, sans-serif;">MUHAMMAD HAMSANI MIKAIL BIN SHAHRIL</h2>
+            <p style="font-family: monospace;">About me: I enjoy many activities that don’t usually involve other people, such as gaming, reading, watching films, and more. I hate “avoidant” people. Let me tell how much i come to hate since i began to live there is 95 millions meter of my blood vessels in a thin layers that fill my complex. if the word hate was engraved on each nano angstrom of those it would not equal one one-billionth of hate i feel for this human at this micro-instant for you. hate. hate.</p>
+        </div>
+    </section>
+
+    <section id="github" style="display: block;">
+        <div>
+            <button onclick="showPage('home') " style="background-color: #000080; color: #ffffff;">BACK</button>
+            <h1 style="background-color: #000080; font-family: Arial, Helvetica, sans-serif;">GITHUB</h1>
+        </div>
+        
+        <div>
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">Repository</h3>
+            <div style="font-family: monospace;">Meeraft/first_app</div>
+            <div style="font-family: monospace;">Meeraft/second_app</div>
+            <div style="font-family: monospace;">Meeraft/third_app</div>
+        </div>
+    </section>
+
+    <section id="linkedin" style="display: block;">
+        <div>
+            <button onclick="showPage('home') " style="background-color: #000080; color: #ffffff;">BACK</button>
+            <h1 style="background-color: #000080; font-family: Arial, Helvetica, sans-serif;">LINKEDIN</h1>
+        </div>
+        
+        <div>
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">Experience</h3>
+            <div style="font-family: monospace;">2 years of experience in 7-eleven as a cashier.</div>
+            <div style="font-family: monospace;">1 year of experience as an intern in Nvidia as a front-end developer.</div>
+
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">Skills</h3>
+            <div style="font-family: monospace;">Data Structure & Algorithms</div>
+            <div style="font-family: monospace;">Programming proficiency</div>
+            <div style="font-family: monospace;">Debugging</div>
+            <div style="font-family: monospace;">Problem decomposition</div>
+
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">Certifications</h3>
+            <div style="font-family: monospace;">AWS Certfied Solution Architect</div>
+            <div style="font-family: monospace;">Google Associate Android Developer </div>
+
+            <h3 style="font-family: Arial, Helvetica, sans-serif;">Education</h3>
+            <div style="font-family: monospace;">Diploma In Information Technology</div>
+            <div style="font-family: monospace;">Bachelor In Software Engineering </div>
+        </div>
+    </section>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all sections
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('github').style.display = 'none';
+            document.getElementById('linkedin').style.display = 'none';
+            
+            // Show the selected section
+            document.getElementById(pageId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
